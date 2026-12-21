@@ -79,4 +79,4 @@ Proyek perancangan Tailpiece Heater dengan judul "Pengembangan Tailpiece Heater 
 ### Anggota Tim:
 - Aprillia Cindy
 - Nahdatul Azizah Putri
-- M. Rafi Adh Dhuha
+- Muhammad Rafi Adh Dhuha
