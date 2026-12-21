@@ -76,7 +76,7 @@ Luaran proyek meliputi prototipe Tailpiece Heater, dokumentasi perancangan dan p
 ## 12. Tim Pengembang
 Proyek perancangan Tailpiece Heater dengan judul "Pengembangan Tailpiece Heater untuk Mencegah Pertumbuhan Biofilm pada Sistem Pipa Wastafel" dikembangkan oleh mahasiswa Program Studi Teknik Biomedis sebagai bagian dari kegiatan Perancangan Sistem Biomedis II.
 
-Anggota Tim:
+# Anggota Tim:
 - Aprillia Cindy
 - Nahdatul Azizah Putri
 - M. Rafi Adh Dhuha
