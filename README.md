@@ -74,7 +74,7 @@ Pengembangan sistem selanjutnya dapat diarahkan pada:
 Luaran proyek meliputi prototipe Tailpiece Heater, dokumentasi perancangan dan perakitan, program mikrokontroler, data hasil pengujian, serta evaluasi kinerja awal dan rekomendasi pengembangan sistem selanjutnya.
 
 ## 12. Tim Pengembang
-Proyek ini dikembangkan sebagai bagian dari kegiatan perancangan dan pengembangan sistem di bidang Teknik Biomedis.
+Proyek perancangan Tailpiece Heater dengan judul "Pengembangan Tailpiece Heater untuk Mencegah Pertumbuhan Biofilm pada Sistem Pipa Wastafel" dikembangkan oleh mahasiswa Program Studi Teknik Biomedis sebagai bagian dari kegiatan Perancangan Sistem Biomedis II.
 
 Anggota Tim:
 - Aprillia Cindy
